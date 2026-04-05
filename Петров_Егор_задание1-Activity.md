@@ -1,4 +1,4 @@
-<img height="800" alt="Global companies-Activity Diagram(Вход в систему) drawio" src="https://github.com/user-attachments/assets/81fdf0ff-7e45-43e1-8dc5-7c6b103baafc" />
+<img width="100%" alt="Global companies-Activity Diagram(Вход в систему) drawio" src="https://github.com/user-attachments/assets/81fdf0ff-7e45-43e1-8dc5-7c6b103baafc" />
 
 ### Диаграмма 1: «Вход в систему»
 
