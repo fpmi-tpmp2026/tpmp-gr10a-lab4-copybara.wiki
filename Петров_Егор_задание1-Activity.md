@@ -1,4 +1,4 @@
-<img width="982" height="822" alt="Global companies-Activity Diagram(Вход в систему) drawio" src="https://github.com/user-attachments/assets/81fdf0ff-7e45-43e1-8dc5-7c6b103baafc" />
+<img height="800" alt="Global companies-Activity Diagram(Вход в систему) drawio" src="https://github.com/user-attachments/assets/81fdf0ff-7e45-43e1-8dc5-7c6b103baafc" />
 
 ### Диаграмма 1: «Вход в систему»
 
@@ -22,7 +22,7 @@
 
 **Результат:** Успешная аутентификация или завершение с ошибкой.
 
-<img width="1311" height="761" alt="Global companies-Activity Diagram(CRUD компания) drawio" src="https://github.com/user-attachments/assets/b0381171-f05d-4651-bd04-13d6b5012ad4" />
+<img height="700" alt="Global companies-Activity Diagram(CRUD компания) drawio" src="https://github.com/user-attachments/assets/b0381171-f05d-4651-bd04-13d6b5012ad4" />
 
 ### Диаграмма 2: «CRUD операции с компаниями»
 
