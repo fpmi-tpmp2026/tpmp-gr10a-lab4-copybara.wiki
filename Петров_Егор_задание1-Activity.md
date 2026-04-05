@@ -22,7 +22,7 @@
 
 **Результат:** Успешная аутентификация или завершение с ошибкой.
 
-<img height="700" alt="Global companies-Activity Diagram(CRUD компания) drawio" src="https://github.com/user-attachments/assets/b0381171-f05d-4651-bd04-13d6b5012ad4" />
+<img width="100%" alt="Global companies-Activity Diagram(CRUD компания) drawio" src="https://github.com/user-attachments/assets/b0381171-f05d-4651-bd04-13d6b5012ad4" />
 
 ### Диаграмма 2: «CRUD операции с компаниями»
 
